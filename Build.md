@@ -1,0 +1,3 @@
+Project structure and build process
+
+Notes for maintainers on how the build and release process works...
