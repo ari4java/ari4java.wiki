@@ -81,6 +81,4 @@ ari.channels().list().execute(new AriCallback<List<Channel>>() {
 });
 ```
 
-Example can be found under the [examples folder](https://github.com/l3nz/ari4java/tree/master/examples)
-
 Happy hacking!
