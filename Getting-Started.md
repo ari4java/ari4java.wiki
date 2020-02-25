@@ -61,7 +61,7 @@ First create an ARI object that acts as your master connector.
 ```java
 ARI ari = ARI.build("http://192.168.56.44:8088/", "test-app", "ari4java", "yothere", AriVersion.IM_FEELING_LUCKY);
 ```
-Assuming `192.168.56.44` is the IP of your Asterisk server. Using `AriVersion.IM_FEELING_LUCKY` is not recommended as we try determine the version it is better to use a specific version like `AriVersion.ARI_5_0_0`
+Assuming `192.168.56.44` is the IP of your Asterisk server. Using `AriVersion.IM_FEELING_LUCKY` is not recommended as we try determine the version it is better to use a specific version like `AriVersion.ARI_5_0_0` see the [Asterisk Version to ARI Version](https://github.com/l3nz/ari4java/wiki/Asterisk-Version-to-ARI-Version) page.
 
 ### Simple blocking call
 The easiest thing we can do is a synchronous query to list active channels.
