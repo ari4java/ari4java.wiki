@@ -17,7 +17,7 @@ exten => 999,2,Stasis(weasels-app)
 
 The program has 3 arguments: `url`, `user` & `pass` so to run with Gradle in the example folder
 ```
-./gradlew :examples:runWeaselsExample --args='"http://192.168.56.44:8088/" ari4java yothere'
+./gradlew runWeaselsExample --args='"http://192.168.56.44:8088/" ari4java yothere'
 ```
 
 ## ConnectAndDial
