@@ -1,12 +1,15 @@
-This Getting Started tutorial aims at showing a number of things:
+## Understanding ARI
+Before continuing, we need to understand a little about ARI :thinking:
 
-* Setting up Asterisk for working with ARI
-* Connecting to ARI
-* Running a simple call
-* Showing how you could make it all non-blocking
-* Showing how to get the events websocket
+> ARI is an asynchronous API that allows developers to build communications applications by exposing the raw primitive objects in Asterisk - channels, bridges, endpoints, media, etc. - through an intuitive REST interface. The state of the objects being controlled by the user are conveyed via JSON events over a WebSocket.
+( From the [Asterisk Wiki](https://wiki.asterisk.org/wiki/pages/viewpage.action?pageId=29395573#AsteriskRESTInterface(ARI)-ARI:AnInterfaceforCommunicationsApplications) )
 
-Enough to get us started!
+ARI is quite a low level API, which means the application you build with ARI needs to take on a lot of responsibilities for those `raw primitive objects`. Your application should be reacting to state changes on those objects, there are 3 ways to get the state changes:
+1. By creating the object using the API
+2. By using the [Stasis Dialplan application](https://wiki.asterisk.org/wiki/display/AST/Asterisk+17+Application_Stasis)
+3. By [subscribing](https://wiki.asterisk.org/wiki/display/AST/Asterisk+17+Applications+REST+API#Asterisk17ApplicationsRESTAPI-subscribe) to the object using the API.
+
+First off we'll need to setup Asterisk, then we can get into the Java code :grinning:
 
 ## Asterisk Setup
 Edit `/etc/asterisk/ari.conf` and create a user `ari4java` that we will use for connecting.
@@ -44,24 +47,39 @@ plugins {
 }
 
 repositories {
-    maven {
-        url  "https://dl.bintray.com/ari4java/maven" 
-    }
-    mavenCentral()
     jcenter()
 }
 
 dependencies {
-    compile 'ch.loway.oss.ari4java:ari4java:0.8.1'
+    compile 'ch.loway.oss.ari4java:ari4java:+'
 }
 ```
-### Connecting to ARI
+### Connect to ARI
 
-First create an ARI object that acts as your master connector.
 ```java
 ARI ari = ARI.build("http://192.168.56.44:8088/", "test-app", "ari4java", "yothere", AriVersion.IM_FEELING_LUCKY);
 ```
 Assuming `192.168.56.44` is the IP of your Asterisk server. Using `AriVersion.IM_FEELING_LUCKY` is not recommended as we try determine the version it is better to use a specific version like `AriVersion.ARI_5_0_0` see the [Asterisk Version to ARI Version](https://github.com/l3nz/ari4java/wiki/Asterisk-Version-to-ARI-Version) page.
+
+### Events websocket
+ARI produces events that your application needs to respond to this is how
+```java
+ari.events().eventWebsocket("test-app").execute(new AriWSCallback<Message>() {new AriWSCallback<List<Channel>>() {
+    @Override
+    public void onSuccess(List<Channel> result) {
+        // code to handle the result ...
+    }
+    @Override
+    public void onFailure(RestException e) {
+        e.printStackTrace();
+    }
+    @Override
+    public void onConnectionEvent(AriConnectionEvent event) {
+        // if you wish to know the status (connected/disconnected) of the WS connection
+    }
+});
+```
+There is also an `AriWSHelper` abstract class that helps you get all the events as separate methods
 
 ### Simple blocking call
 The easiest thing we can do is a synchronous query to list active channels.
@@ -86,23 +104,4 @@ ari.channels().list().execute(new AriCallback<List<Channel>>() {
 });
 ```
 
-### Events websocket
-ARI produces events that your application needs to respond to this is how
-```java
-ari.events().eventWebsocket("test-app").execute(new AriWSCallback<Message>() {new AriWSCallback<List<Channel>>() {
-    @Override
-    public void onSuccess(List<Channel> result) {
-        // code to handle the result ...
-    }
-    @Override
-    public void onFailure(RestException e) {
-        e.printStackTrace();
-    }
-    @Override
-    public void onConnectionEvent(AriConnectionEvent event) {
-        // if you wish to know the status (connected/disconnected) of the WS connection
-    }
-});
-```
-
-Happy hacking!
+:boom: Happy hacking! :sunglasses:
