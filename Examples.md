@@ -19,6 +19,7 @@ The program has 3 arguments: `url`, `user` & `pass` so to run with Gradle in the
 ```
 ./gradlew runWeaselsExample --args='"http://192.168.56.44:8088/" ari4java yothere'
 ```
+See the [source code](https://github.com/l3nz/ari4java/blob/master/examples/src/main/java/ch/loway/oss/ari4java/examples/Weasels.java)
 
 ## ConnectAndDial
 ...
