@@ -1,11 +1,8 @@
-The [examples folder](https://github.com/l3nz/ari4java/tree/master/examples) has some examples to get you quickly oriented with ARI4Java
-
-- [Weasels](#weasels)
-- [ConnectAndDial](#connectanddial)
+The [examples folder](https://github.com/l3nz/ari4java/tree/master/examples) has some examples to get you quickly oriented with ARI4Java, please make sure your read the [Understanding ARI](https://github.com/l3nz/ari4java/wiki/Getting-Started/_edit#understanding-ari) on Getting Started page.
 
 ## Weasels
-Weasels simply plays the "Weasels have eaten our phone system" prompt when receiving a `StasisStart` event then hangs up.
-The app will stay running for 5 minutes then exits.
+Dialling 999 from a connected phone simply plays the "Weasels have eaten our phone system" prompt when receiving a `StasisStart` event then hangs up.
+The app will stay running for 5 minutes before it exits.
 
 Setup Asterisk as per the [Getting Started - Asterisk Setup](https://github.com/l3nz/ari4java/wiki/Getting-Started#asterisk-setup) and add an entry in your dialplan to start the stasis app:
 
