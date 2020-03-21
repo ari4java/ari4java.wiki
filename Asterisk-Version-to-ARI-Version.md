@@ -7,7 +7,7 @@ While using `AriVersion.IM_FEELING_LUCKY` tries to determine the correct version
 The table below is built up using the git tags to link the Asterisk version to the corresponding ARI version:
 
 | Asterisk | ARI |
-| --- | --- |
+| :-- | :-- |
 | 12.0.0 | 1.0.0 |
 | 12.0.0-alpha1 | 0.0.1 |
 | 12.0.0-alpha2 | 0.0.1 |
@@ -146,6 +146,8 @@ The table below is built up using the git tags to link the Asterisk version to t
 | 13.31.0 | 1.10.2 |
 | 13.31.0-rc1 | 1.10.2 |
 | 13.31.0-rc2 | 1.10.2 |
+| 13.32.0 | 1.11.2 |
+| 13.32.0-rc1 | 1.11.2 |
 | 13.4.0 | 1.7.0 |
 | 13.4.0-rc1 | 1.7.0 |
 | 13.5.0 | 1.8.0 |
@@ -276,6 +278,8 @@ The table below is built up using the git tags to link the Asterisk version to t
 | 16.8.0 | 4.0.2 |
 | 16.8.0-rc1 | 4.0.2 |
 | 16.8.0-rc2 | 4.0.2 |
+| 16.9.0 | 4.1.2 |
+| 16.9.0-rc1 | 4.1.2 |
 | 17.0.0 | 5.0.0 |
 | 17.0.0-rc1 | 5.0.0 |
 | 17.0.0-rc2 | 5.0.0 |
@@ -287,6 +291,8 @@ The table below is built up using the git tags to link the Asterisk version to t
 | 17.2.0 | 5.0.0 |
 | 17.2.0-rc1 | 5.0.0 |
 | 17.2.0-rc2 | 5.0.0 |
+| 17.3.0 | 5.1.0 |
+| 17.3.0-rc1 | 5.1.0 |
 | certified/13.1-cert1 | 1.6.0 |
 | certified/13.1-cert1-rc1 | 1.6.0 |
 | certified/13.1-cert1-rc2 | 1.6.0 |
@@ -338,3 +344,4 @@ The table below is built up using the git tags to link the Asterisk version to t
 | certified/16.3-cert1 | 4.0.1 |
 | certified/16.8-cert1-rc1 | 4.0.2 |
 | certified/16.8-cert1-rc2 | 4.0.2 |
+| certified/16.8-cert1-rc3 | 4.0.2 |
