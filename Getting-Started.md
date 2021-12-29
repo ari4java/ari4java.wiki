@@ -47,7 +47,7 @@ plugins {
 }
 
 repositories {
-    jcenter()
+    mavenCentral()
 }
 
 dependencies {
@@ -59,7 +59,7 @@ dependencies {
 ```java
 ARI ari = ARI.build("http://192.168.56.44:8088/", "test-app", "ari4java", "yothere", AriVersion.IM_FEELING_LUCKY);
 ```
-Assuming `192.168.56.44` is the IP of your Asterisk server. Using `AriVersion.IM_FEELING_LUCKY` is not recommended as we try determine the version it is better to use a specific version like `AriVersion.ARI_5_0_0` see the [Asterisk Version to ARI Version](https://github.com/l3nz/ari4java/wiki/Asterisk-Version-to-ARI-Version) page.
+Assuming `192.168.56.44` is the IP of your Asterisk server. Using `AriVersion.IM_FEELING_LUCKY` is not recommended as we try determine the version by connecting to Asterisk. It is better to use a specific version like `AriVersion.ARI_5_0_0` see the [Asterisk Version to ARI Version](https://github.com/l3nz/ari4java/wiki/Asterisk-Version-to-ARI-Version) page. (It's just easier for examples to use `AriVersion.IM_FEELING_LUCKY`).
 
 ### Events websocket
 ARI produces events that your application needs to respond to this is how
@@ -79,7 +79,22 @@ ari.events().eventWebsocket("test-app").execute(new AriWSCallback<Message>() {ne
     }
 });
 ```
-There is also an `AriWSHelper` abstract class that helps you get all the events as separate methods
+There is also an `AriWSHelper` abstract class that helps you get all the events as separate methods.
+It's also advised to offload the work to an ExecutorService (aka thread pool) to avoid the Netty WorkerGroup exhaustion.
+```java
+final ExecutorService threadPool = Executors.newFixedThreadPool(10);
+ari.events().eventWebsocket(APP_NAME).execute(new AriWSHelper() {
+    @Override
+    public void onSuccess(Message message) {
+        threadPool.execute(() -> super.onSuccess(message));
+    }
+
+    @Override
+    protected void onStasisStart(StasisStart message) {
+        // code to handle Stasis Start...
+    }
+});
+```
 
 ### Simple blocking call
 The easiest thing we can do is a synchronous query to list active channels.
