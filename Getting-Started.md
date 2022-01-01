@@ -9,8 +9,8 @@ ARI is quite a low level API, which means the application you build with ARI nee
 2. By using the [Stasis Dialplan application](https://wiki.asterisk.org/wiki/display/AST/Asterisk+17+Application_Stasis)
 3. By [subscribing](https://wiki.asterisk.org/wiki/display/AST/Asterisk+17+Applications+REST+API#Asterisk17ApplicationsRESTAPI-subscribe) to the object using the API.
 
-First off we'll need to setup Asterisk, then we can get into the Java code :grinning:
-(:note: the [Examples](https://github.com/ari4java/ari4java/wiki/Examples) )
+First off we'll need to setup Asterisk, then we can get into the Java code :grinning: <br />
+(:spiral_notepad: the [Examples](https://github.com/ari4java/ari4java/wiki/Examples) has a vagrant box which does the setup automatically :sunglasses:)
 
 ## Asterisk Setup
 Edit `/etc/asterisk/ari.conf` and create a user `ari4java` that we will use for connecting.
