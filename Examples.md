@@ -52,7 +52,9 @@ so to run with Gradle in the example folder
 ./gradlew runWeaselsExample --args='"http://192.168.56.44:8088/" ari4java yothere 6.0.0'
 ```
 Once running use the convenient
-[[https://github.com/ari4java/ari4java/blob/master/wiki-images/example-weasels.png|alt=Weasels Example]]
+
+[[https://github.com/ari4java/ari4java/blob/master/wiki-images/example-weasels.png|alt=Weasels Example height=50]]
+
 button on the Web phone.
 
 See the [source code](https://github.com/ari4java/ari4java/blob/master/examples/src/main/java/ch/loway/oss/ari4java/examples/Weasels.java)
