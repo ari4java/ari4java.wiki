@@ -10,6 +10,7 @@ ARI is quite a low level API, which means the application you build with ARI nee
 3. By [subscribing](https://wiki.asterisk.org/wiki/display/AST/Asterisk+17+Applications+REST+API#Asterisk17ApplicationsRESTAPI-subscribe) to the object using the API.
 
 First off we'll need to setup Asterisk, then we can get into the Java code :grinning:
+(:note: the [Examples](https://github.com/ari4java/ari4java/wiki/Examples) )
 
 ## Asterisk Setup
 Edit `/etc/asterisk/ari.conf` and create a user `ari4java` that we will use for connecting.
@@ -51,7 +52,8 @@ repositories {
 }
 
 dependencies {
-    compile 'ch.loway.oss.ari4java:ari4java:+'
+    implementation 'ch.loway.oss.ari4java:ari4java:+'
+    implementation 'ch.qos.logback:logback-classic:1.2.10'
 }
 ```
 ### Connect to ARI
