@@ -17,11 +17,11 @@ On Google Chrome Open Advanced and use `proceed to website` option, if that is m
 
 At the top of the ***Web Phone*** card there is an option to login with either extension 100 or 200.
 
-[[https://github.com/ari4java/ari4java/blob/master/wiki-images/example-phone-1.png|alt=Phone Login]]
+<img src="https://github.com/ari4java/ari4java/raw/master/wiki-images/example-phone-1.png" alt="Phone Examples" width=300>
 
 Once logged in there's a convenient ***Examples*** card with buttons to use for the examples below :sunglasses:.
 
-[[https://github.com/ari4java/ari4java/blob/master/wiki-images/example-phone-2.png|alt=Phone Examples]]
+<img src="https://github.com/ari4java/ari4java/raw/master/wiki-images/example-phone-2.png" alt="Phone Examples" width=620>
 
 :wrench: *Advanced* after the initial setup of the vagrant box you add the `NET_BRIDGE` env to the up command to add a
 bridged network interface, this will get an IP from your router so you can connect to Asterisk from other devices on
@@ -52,9 +52,7 @@ so to run with Gradle in the example folder
 ./gradlew runWeaselsExample --args='"http://192.168.56.44:8088/" ari4java yothere 6.0.0'
 ```
 Once running use the convenient
-
-[[https://github.com/ari4java/ari4java/blob/master/wiki-images/example-weasels.png|alt=Weasels Example height=50]]
-
+<img src="https://github.com/ari4java/ari4java/raw/master/wiki-images/example-weasels.png" alt="Weasels Example" height=50>
 button on the Web phone.
 
 See the [source code](https://github.com/ari4java/ari4java/blob/master/examples/src/main/java/ch/loway/oss/ari4java/examples/Weasels.java)
@@ -89,10 +87,11 @@ so to run with Gradle in the example folder
 ./gradlew runComprehensiveExample --args='8090 "http://192.168.56.44:8088/" ari4java yothere 6.0.0'
 ```
 Once running use one the convenient
-[[https://github.com/ari4java/ari4java/blob/master/wiki-images/example-comp-1.png|alt=Comprehensive Example 1]]
-[[https://github.com/ari4java/ari4java/blob/master/wiki-images/example-comp-2.png|alt=Comprehensive Example 2]]
-[[https://github.com/ari4java/ari4java/blob/master/wiki-images/example-comp-3.png|alt=Comprehensive Example 3]]
+<img src="https://github.com/ari4java/ari4java/raw/master/wiki-images/example-comp-1.png" alt="Comprehensive Example 1" height=50>
+<img src="https://github.com/ari4java/ari4java/raw/master/wiki-images/example-comp-2.png" alt="Comprehensive Example 2" height=50>
+<img src="https://github.com/ari4java/ari4java/raw/master/wiki-images/example-comp-3.png" alt="Comprehensive Example 3" height=50>
 buttons on the Web phone.
+
 For the `Rest Call ...` or `Statis Call ...` you'll need a 2 browser windows - 1 logged in to 100 and the other 200.
 - The `Rest Echo Test` calls the logged in extension then a 123 extension in the dailplan that executes the `Echo` dialplan app.
 - The `Rest Call ...` 1st calls the logged in extension, you'll need to answer that,
