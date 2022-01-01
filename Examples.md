@@ -1,5 +1,5 @@
 The [examples folder](https://github.com/ari4java/ari4java/tree/master/examples) has some examples to get you quickly oriented with ARI4Java,
-please make sure your read the [Understanding ARI](https://github.com/l3nz/ari4java/wiki/Getting-Started/_edit#understanding-ari) on Getting Started page.
+please make sure your read the [Understanding ARI](https://github.com/ari4java/ari4java/wiki/Getting-Started/#understanding-ari) on Getting Started page.
 
 ## Vagrant :toolbox:
 
