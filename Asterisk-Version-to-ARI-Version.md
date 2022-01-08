@@ -1,7 +1,7 @@
 ## ARI Versions
 
 Within the Asterisk project ARI is versioned, these version numbers are not the same as the Asterisk version and also unrelated to ARI4Java's version.
-It is important to note the version of Asterisk you are running so you can instantiate the library using the correct version.
+It is important to note the version of Asterisk you are running, so you can instantiate the library using the correct version.
 While using `AriVersion.IM_FEELING_LUCKY` tries to determine the correct version, it is recommended to rather specify a version for application stability. Generally it is safe to use an older version of ARI on a new Asterisk, but not the other way around.
 
 The table below is built up using the git tags to link the Asterisk version to the corresponding ARI version:
@@ -312,6 +312,15 @@ The table below is built up using the git tags to link the Asterisk version to t
 | 16.2.1 | 4.0.0 |
 | 16.20.0 | 4.1.3 |
 | 16.20.0-rc1 | 4.1.3 |
+| 16.21.0 | 4.1.3 |
+| 16.21.0-rc1 | 4.1.3 |
+| 16.21.0-rc2 | 4.1.3 |
+| 16.21.0-rc3 | 4.1.3 |
+| 16.21.1 | 4.1.3 |
+| 16.22.0 | 4.1.3 |
+| 16.22.0-rc1 | 4.1.3 |
+| 16.23.0 | 4.1.3 |
+| 16.23.0-rc1 | 4.1.3 |
 | 16.3.0 | 4.0.1 |
 | 16.3.0-rc1 | 4.0.1 |
 | 16.4.0 | 4.0.2 |
@@ -389,6 +398,19 @@ The table below is built up using the git tags to link the Asterisk version to t
 | 18.5.1 | 6.0.0 |
 | 18.6.0 | 6.0.0 |
 | 18.6.0-rc1 | 6.0.0 |
+| 18.7.0 | 6.0.0 |
+| 18.7.0-rc1 | 6.0.0 |
+| 18.7.0-rc2 | 6.0.0 |
+| 18.7.0-rc3 | 6.0.0 |
+| 18.7.1 | 6.0.0 |
+| 18.8.0 | 6.0.0 |
+| 18.8.0-rc1 | 6.0.0 |
+| 18.9.0 | 6.0.0 |
+| 18.9.0-rc1 | 6.0.0 |
+| 19.0.0 | 7.0.0 |
+| 19.0.0-rc1 | 7.0.0 |
+| 19.1.0 | 7.0.0 |
+| 19.1.0-rc1 | 7.0.0 |
 | certified/13.1-cert1 | 1.6.0 |
 | certified/13.1-cert1-rc1 | 1.6.0 |
 | certified/13.1-cert1-rc2 | 1.6.0 |
@@ -444,6 +466,9 @@ The table below is built up using the git tags to link the Asterisk version to t
 | certified/16.8-cert1-rc3 | 4.0.2 |
 | certified/16.8-cert1-rc4 | 4.0.2 |
 | certified/16.8-cert1-rc5 | 4.0.2 |
+| certified/16.8-cert10 | 4.0.2 |
+| certified/16.8-cert11 | 4.0.2 |
+| certified/16.8-cert12 | 4.0.2 |
 | certified/16.8-cert2 | 4.0.2 |
 | certified/16.8-cert3 | 4.0.2 |
 | certified/16.8-cert4 | 4.0.2 |
