@@ -481,3 +481,4 @@ The table below is built up using the git tags to link the Asterisk version to t
 | certified/16.8-cert7 | 4.0.2 |
 | certified/16.8-cert8 | 4.0.2 |
 | certified/16.8-cert9 | 4.0.2 |
+| certified/18.9-cert1-rc1 | 6.0.0 |
