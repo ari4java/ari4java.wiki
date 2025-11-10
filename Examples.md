@@ -13,6 +13,7 @@ From the examples folder executing `vagrant up` (or `vagrant up --provider docke
 
 Not only is Asterisk included in the vagrant box, but via the Asterisk static-http server 
 a web phone :telephone_receiver: (using JsSIP) has been created. It can be accessed at https://192.168.56.44:8089/static/ari4java-phone.html or https://localhost:8089/static/ari4java-phone.html if docker used.
+
 :warning: As we are using self-singed certificates the browser will give an error, you will need to acknowledge that and then allow access to the :microphone: microphone.
 On Google Chrome Open Advanced and use `proceed to website` option, if that is missing type `thisisunsafe` :ninja:
 
