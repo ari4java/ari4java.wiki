@@ -8,7 +8,7 @@ For convenience :beers: the examples work off an Asterisk Server :asterisk: in a
 You will need to install [Vagrant](https://www.vagrantup.com/downloads) & [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 (or [Docker](https://docs.docker.com/desktop/install/mac-install/) if you're on a Mac with Apple Silicon)
 
-From the examples folder executing `vagrant up` (or `vagrant up --provider docker` for M1 Mac) will setup an Ubuntu 20.04 Box, then downloads and installs Asterisk within it.
+From the examples folder executing `vagrant up` (or `vagrant up --provider docker`) will setup an Ubuntu 22.04 Box, then downloads and installs Asterisk within it.
 `vagrant halt` will stop the box (you can start it later using `vagrant up`) and `vagrant destroy` will delete it (useful to reclaim the space it used when it's no longer required).
 
 Not only is Asterisk included in the vagrant box, but via the Asterisk static-http server 
