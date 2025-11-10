@@ -26,6 +26,8 @@ In a command terminal change directory to the `codegen` folder and execute the `
 ```
 You'll find the resulting jar file under the build/libs folder.
 
+## Examples build
+For local development of the examples add a `.build-examples` file (`touch .build-examples`) this will then include the examples folder and use gradles dependency substitution feature, otherwise change directory to the examples folder and use gradle from there.
 
 ## GitHub Action automation
 The project has some actions to automate ARI version downloads & the release.
