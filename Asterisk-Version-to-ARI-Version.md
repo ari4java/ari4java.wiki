@@ -556,6 +556,7 @@ The table below is built up using the git tags to link the Asterisk version to t
 | 20.18.1 | 8.0.0 |
 | 20.18.2 | 8.0.0 |
 | 20.19.0-rc1 | 8.0.0 |
+| 20.19.0-rc2 | 8.0.0 |
 | 20.2.0 | 8.0.0 |
 | 20.2.0-rc1 | 8.0.0 |
 | 20.2.1 | 8.0.0 |
@@ -662,6 +663,7 @@ The table below is built up using the git tags to link the Asterisk version to t
 | 22.8.1 | 10.0.0 |
 | 22.8.2 | 10.0.0 |
 | 22.9.0-rc1 | 10.0.0 |
+| 22.9.0-rc2 | 10.0.0 |
 | 23.0.0 | 11.0.0 |
 | 23.0.0-pre1 | 11.0.0 |
 | 23.0.0-rc1 | 11.0.0 |
@@ -674,6 +676,7 @@ The table below is built up using the git tags to link the Asterisk version to t
 | 23.2.1 | 11.0.0 |
 | 23.2.2 | 11.0.0 |
 | 23.3.0-rc1 | 11.0.0 |
+| 23.3.0-rc2 | 11.0.0 |
 | certified-18.9-cert10 | 6.0.0 |
 | certified-18.9-cert11 | 6.0.0 |
 | certified-18.9-cert12 | 6.0.0 |
