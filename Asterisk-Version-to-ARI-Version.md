@@ -688,6 +688,7 @@ The table below is built up using the git tags to link the Asterisk version to t
 | certified-18.9-cert15 | 6.0.0 |
 | certified-18.9-cert16 | 6.0.0 |
 | certified-18.9-cert17 | 6.0.0 |
+| certified-18.9-cert18 | 6.0.0 |
 | certified-18.9-cert4 | 6.0.0 |
 | certified-18.9-cert5 | 6.0.0 |
 | certified-18.9-cert6 | 6.0.0 |
