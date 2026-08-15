@@ -693,6 +693,7 @@ The table below is built up using the git tags to link the Asterisk version to t
 | 23.4.0-rc1 | 11.0.0 |
 | 23.4.1 | 11.0.0 |
 | 23.5.0-rc1 | 11.0.0 |
+| 24.0.0-pre1 | 12.0.0 |
 | certified-18.9-cert10 | 6.0.0 |
 | certified-18.9-cert11 | 6.0.0 |
 | certified-18.9-cert12 | 6.0.0 |
